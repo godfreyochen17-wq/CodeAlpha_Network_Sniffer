@@ -33,3 +33,7 @@ A basic network packet sniffer built in Python using the Scapy library. This too
 - Python 3.8+
 - [Npcap](https://npcap.com/#download) installed (Windows only) — check "Install Npcap in WinPcap API-compatible Mode" during setup
 - Scapy installed:
+
+  ```bash
+  pip install scapy
+  ```
